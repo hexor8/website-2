@@ -1,0 +1,24 @@
+1:"$Sreact.fragment"
+2:I[47257,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"ClientPageRoot"]
+3:I[15332,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js","/website-2/_next/static/chunks/1_jza7jcg1x25.js"],"default"]
+6:I[97367,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+b:I[97367,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"ViewportBoundary"]
+c:I[97367,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"MetadataBoundary"]
+d:I[27201,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"IconMark"]
+f:I[39756,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"default"]
+10:I[37457,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"default"]
+a:X
+12:X
+12:C
+0:{"buildId":"TY46s1eGIZUq-KqkhqxpF","data":[{"rsc":["$","$1","c",{"children":[["$","$L2",null,{"Component":"$3","serverProvidedParams":{"searchParams":{},"params":{},"promises":["$@4","$@5"]}}],[["$","script","script-0",{"src":"/website-2/_next/static/chunks/1_jza7jcg1x25.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"isPartial":"$@9","staleTime":"$a","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$Lb",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","div",null,{"hidden":true,"children":["$","$Lc",null,{"children":["$","$7",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"HEXOR_8 — Tools for DaVinci Resolve"}],["$","meta","1",{"name":"description","content":"Plugins, Fuses and macros for DaVinci Resolve, plus video editing, motion graphics and design for creators."}],["$","link","2",{"rel":"icon","href":"/website-2/brand/favicon.svg"}],["$","$Ld","3",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@e","staleTime":"$a","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Lf",null,{"parallelRouterKey":"children","template":["$","$L10",null,{}]}]]}],"isPartial":"$@11","staleTime":"$a","varyParams":"$12"}],"isUpgradeableISRFallback":false,"a":"$@13","rootVaryParams":null,"needsRuntimeRequest":"$@14"}
+4:{}
+5:"$0:data:0:rsc:props:children:0:props:serverProvidedParams:params"
+8:null
+14:true
+a:300
+a:C
+13:0
+e:"$undefined"
+11:"$undefined"
+9:"$undefined"

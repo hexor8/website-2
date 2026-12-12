@@ -1,0 +1,22 @@
+1:"$Sreact.fragment"
+2:I[75338,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js","/website-2/_next/static/chunks/1z298g--lgip_.js"],"YouTubeGrid"]
+3:I[22016,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js","/website-2/_next/static/chunks/1z298g--lgip_.js"],""]
+4:I[97367,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"OutletBoundary"]
+5:"$Sreact.suspense"
+9:I[97367,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"ViewportBoundary"]
+a:I[97367,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"MetadataBoundary"]
+b:I[27201,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"IconMark"]
+d:I[39756,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"default"]
+e:I[37457,["/website-2/_next/static/chunks/0qut4jypw120x.js","/website-2/_next/static/chunks/3_roqyimza2jm.js"],"default"]
+8:X
+10:X
+10:C
+0:{"buildId":"TY46s1eGIZUq-KqkhqxpF","data":[{"rsc":["$","$1","c",{"children":[[["$","section",null,{"className":"wrap-wide pb-10 pt-14 md:pt-20","children":[["$","p",null,{"className":"eyebrow mb-4","children":"Tutorials"}],["$","h1",null,{"className":"max-w-3xl t-h1 rise-in","children":"Learn DaVinci Resolve"}],["$","p",null,{"className":"mt-4 max-w-2xl text-lg text-fg-2","children":"Short, practical breakdowns of transitions, text animation and design, on the Edit and Fusion pages."}]]}],["$","section",null,{"className":"wrap-wide","children":[["$","$L2",null,{"videos":[{"id":"uNor3hNoEG4","title":"Easy Streach Bounce TEXT animation with 4 nodes inside Davinci resolve ","views":441,"age":"2w ago","duration":"1:10"},{"id":"c6u1KgQGiZo","title":"How to Make the Easy Hyperslide Transition in DaVinci Resolve for both edit & fusion page #tutorial","views":999,"age":"1mo ago","duration":"1:28"},{"id":"DChrj259lec","title":"I Made a Professional Anime Banner in DaVinci Resolve","views":651,"age":"3mo ago","duration":"2:51"}]}],["$","div",null,{"className":"mt-14 flex flex-wrap items-center gap-4 border-t border-line pt-8","children":[["$","p",null,{"className":"text-fg-2","children":"More on the channel, and new ones as they come out."}],["$","$L3",null,{"className":"inline-flex min-h-11 items-center justify-center gap-2 rounded-[var(--radius-btn)] px-5 text-[0.9375rem] font-medium transition-[background-color,color,border-color,box-shadow,scale] duration-200 ease-[var(--ease-out)] active:scale-[0.97] disabled:pointer-events-none disabled:opacity-45 select-none border border-line-strong bg-transparent text-fg hover:bg-surface-2 hover:border-fg-3","target":"_blank","rel":"noopener noreferrer","href":"https://www.youtube.com/@hexor_8","children":"Subscribe on YouTube"}]]}]]}]],[["$","script","script-0",{"src":"/website-2/_next/static/chunks/1z298g--lgip_.js","async":true}]],["$","$L4",null,{"children":["$","$5",null,{"name":"Next.MetadataOutlet","children":"$@6"}]}]]}],"isPartial":"$@7","staleTime":"$8","varyParams":null},{"rsc":["$","$1","h",{"children":[null,["$","$L9",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}]]}],["$","div",null,{"hidden":true,"children":["$","$La",null,{"children":["$","$5",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Tutorials · HEXOR_8"}],["$","meta","1",{"name":"description","content":"DaVinci Resolve tutorials: transitions, text animation and design."}],["$","link","2",{"rel":"icon","href":"/website-2/brand/favicon.svg"}],["$","$Lb","3",{}]]}]}]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"isPartial":"$@c","staleTime":"$8","varyParams":null},{"rsc":["$","$1","c",{"children":[null,["$","$Ld",null,{"parallelRouterKey":"children","template":["$","$Le",null,{}]}]]}],"isPartial":"$@f","staleTime":"$8","varyParams":"$10"}],"isUpgradeableISRFallback":false,"a":"$@11","rootVaryParams":null,"needsRuntimeRequest":"$@12"}
+6:null
+12:true
+8:300
+8:C
+11:0
+c:"$undefined"
+f:"$undefined"
+7:"$undefined"
